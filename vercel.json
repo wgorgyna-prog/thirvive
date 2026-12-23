@@ -10,7 +10,9 @@
     { "source": "/universe/:path*", "destination": "/universe/index.html" }
   ],
   "functions": {
-    "api/[...path].mjs": { "maxDuration": 60 }
+    "api/[...path].mjs": {
+      "maxDuration": 60,
+      "includeFiles": "src/core/**/*.ts"
+    }
   }
 }
-
