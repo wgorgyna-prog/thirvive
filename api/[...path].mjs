@@ -1,1 +1,1 @@
-export {default} from '../src/vercel-api.mjs'
+export {default} from '../function-bundle/vercel-api.mjs'
