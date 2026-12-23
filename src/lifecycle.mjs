@@ -17,4 +17,106 @@ export function active(book){
  return book.d&&book.d.hash===buildSnapshot(book.b).hash&&book.d.state!=='invalidated'&&same(book.settings,book.d.options)?book.d:null
 }
 function setCurrent(book,d){
- const''&÷"‡&V6öâ—Ð¦6öç7BVwÖãÓç¶6†V6²„çVÖ&W"æ—56fT–çFVvW"†â’Âv–çfÆ–BÖ–æ÷"Væ—G2r“·&WGW&ââóÐ¦6öç7BF—3Ô'&’æg&öÒ‡¶ÆVæwFƒ£“ÒÂ…òÆ’“Óæ’³¦6öç7BÆÆ÷vVCÖæWr6WB…²v66VÆW&FRrÂvFVfW%÷–&ÆRrÂvFVfW%÷7VæBrÂvG&uöf6–Æ—G’uÒ¦W‡÷'BgVæ7F–öâ66Væ&–ò†–çWB—°¢6†V6²†–çWBbgG—Vöb–çWBægVæF–æsÓÓÒv&ööÆVârbe³ÃuÒæ–æ6ÇVFW2†–çWBæFVÆ’’bdö&¦V7Bæ¶W—2†–çWB’æÆVæwFƒÓÓÓ"ÂwVç7W÷'FVB66Væ&–òr¢&WGW&â¶gVæF–æs¦–çWBægVæF–ærÆFVÆ“¦–çWBæFVÆ—Ð§Ð ¢òòF†—2FFW"66WG2öæÇ’F†R7–çF†WF–2&÷FV7F–öâ6öçG&7BâãRvWG2ÖF†VÖF–6À¢òò&ö&ÆVÒÂæWfW"6V6öæB'W6–æW727FFRâF’—2F†Rf—'7Bf÷&V67BFFRÂ–â&÷F‚ÖöFVÇ2à¦W‡÷'BgVæ7F–öâFB†&öö²Æ–çWB—°¢6öç7B÷F–öç3×66Væ&–ò†–çWB¢6öç7B#Ö&öö²æ"ÆÆ—fSÖ'V–ÆE6æ6†÷B†"¢6†V6²†"ç7–çF†WF–2bf"æ7W'&Væ7“ÓÓÒtTurbf"æf—‡GW&T–CÓÓÒuEbÕ”2Ó“×crbfÆ—fRæ6÷fW&vTF—3ÓÓÓ“bdçVÖ&W"æ—4–çFVvW"†Æ—fRæ4ödF’’bfÆ—fRæ4ödF“ãÓbfÆ—fRæ4ödF“Ã“ÂwVç7W÷'FVB6÷fW&vRr¢6†V6²†"ç7F'DFFSÓÓÖFFTödF’†"ç7F'DFFRÃ’bf"çöÆ–7’ç&W6W'fTÖ–æ÷#ãÓbf"çöÆ–7’æÖ„FV'DÖ–æ÷#ãÓÂv–çfÆ–BöÆ–7’r¢6öç7BcÖ"æf6–Æ—F–W2æf–æB‡ƒÓç‚æÆ–3ÓÓÒtbr¢6†V6²†bbbbæVæ&ÆVBÂwVæW‡V7FVBgVæF–ær7FFRr¢6öç7B'W6–æW73Ö÷F–öç2ægVæF–æsöf6–Æ—G•öÆ–7’†"Æbæ–BÇG'VR“¦ ¢6öç7B&6SÖ'V–ÆE6æ6†÷B†'W6–æW72¢6öç7B66W3Õ¶&6UÐ¢6öç7Bg&öÔF“ÔÖF‚æÖ‚ƒÆÆ—fRæ4ödF’¢6öç7Bw&–CÖF—2æf–ÇFW"†F“ÓæF“ãÖg&öÔF’¢òò7G&W72öæÇ’Væ6öæf—&ÖVB7W7FöÖW"&V6V—G2â6öæf—&ÖVBF–Ö–ærw&VVÖVçB—2æ÷BFVÆ–VBà¢6öç7B6†ævW3Ö&6RæWfVçG2æf–ÇFW"†SÓæRæ¶–æCÓÓÒw&V6V—f&ÆRrbfRæ6W'F–çG“ÓÓÒvW‡V7FVBr’æÖ†SÓà¢RæF’³sÃÓ“÷·G—S¢w6†–gEöWfVçBrÆV6öæöÖ–4–C¦RæV6öæöÖ–4–BÇFôF“¦RæF’³wÓ§·G—S¢w&VÖ÷fUöWfVçBrÆV6öæöÖ–4–C¦RæV6öæöÖ–4–GÒ¢–b†÷F–öç2æFVÆ’–66W2çW6‚†'V–ÆE6æ6†÷B†'W6–æW72Ã“Æ6†ævW2’¢6öç7B6æF–FFW3Ö&6Ræ–çFW'fVçF–öç2æÖ†“Óâ‡²ââæ’Ç&V6öç3¥¶’ç&V6öå×Ò’¢6öç7B6†ö–6W3Ö6æF–FFW2æf–ÇFW"†“Óæ’æVÆ–v–&–Æ—G“ÓÓÒvVÆ–v–&ÆRr¢6†V6²†æWr6WB†6æF–FFW2æÖ‡ƒÓç‚æ–B’’ç6—¦SÓÓÖ6æF–FFW2æÆVæwF‚bfæWr6WB†6æF–FFW2æÖ‡ƒÓç‚æ6öFR’’ç6—¦SÓÓÖ6æF–FFW2æÆVæwF‚ÂvÖ&–wV÷W2÷F–öç2r¢6öç7Bw&÷W3ÖæWrÖ‚¢6öç7Bf'3Ö6†ö–6W2æÖ‚†—bÆ–æFW‚“Óç°¢6†V6²†ÆÆ÷vVBæ†2†—bæÆWfW"’bb—bç&WV—&VDw&÷Wbb—bæFWVæG4öãòæÆVæwF‚bf—bç6÷W&6T–G2æÆVæwFƒÓÓÓÂwVç7W÷'FVB–çFW'fVçF–öâr¢6†V6²†—bæ6÷7DÖ–æ÷#ãÓbf—bæFV'DÖ–æ÷#ãÓbf—bæVff÷'D†÷W'3ãÓbf—bæVffV7G2æÆVæwF‚ÂwFW&×2r¢6öç7B6÷W&6SÖ—bç6÷W&6T–G5³Ð¢–b†—bæÆWfW#ÓÓÒvG&uöf6–Æ—G’r—°¢6†V6²†÷F–öç2ægVæF–ærbg6÷W&6SÓÓÖbæ–Bbfbç&W–ÖVçG2æÆVæwFƒãbfbç&W–ÖVçG2æWfW'’‡#Óç"æF“æbæG&tF’bg"æF“ÃÓ“’bf—bæFV'DÖ–æ÷#ÓÓÖbæG&tÖ–æ÷"ÂvgVæF–ærF–Âr¢ÖVÇ6W°¢6öç7BWfVçCÖ&6RæWfVçG2æf–æB†SÓæRæV6öæöÖ–4–CÓÓ×6÷W&6R¢6†V6²†WfVçBbbWfVçBæÖæFF÷'’bb²w—&öÆÂrÂwF‚uÒæ–æ6ÇVFW2†WfVçBæ¶–æB’bfWfVçBæ6W'F–çG“ÓÓÒv6öæf—&ÖVBrÂw&÷FV7FVB6÷W&6Rr¢6†V6²†—bæVffV7G2ç6öÖR‡ƒÓç‚æF“ÓÓÖWfVçBæF’bg‚æÖ÷VçDÖ–æ÷#ÓÓÒÖWfVçBæÖ÷VçDÖ–æ÷"’ÂvÖ—76–ær&WfW'6Âr¢Ð¢6†V6²†—bæVffV7G2æWfW'’‡ƒÓæF—2æ–æ6ÇVFW2‡‚æF’’bg‚æF“æÆ—fRæ4ödF’bdçVÖ&W"æ—56fT–çFVvW"‡‚æÖ÷VçDÖ–æ÷"’’b`¢—bæVffV7G2ç&VGV6R‚†âÇ‚“Óæâ·‚æÖ÷VçDÖ–æ÷"Ã“ÓÓÒÖ—bæ6÷7DÖ–æ÷"ÂvÖ—76–ærfVR÷"&W–ÖVçBr¢6öç7BæÖSÒw‚r²†–æFW‚³’Æw&÷WÖ—bæw&÷Wóö—bæ–@¢w&÷W2ç6WB†w&÷WÅ²âââ†w&÷W2ævWB†w&÷W“óõµÒ’ÆæÖUÒ¢&WGW&â¶æÖRÆ6æF–FFT–C¦—bæ–BÆ6öFS¦—bæ6öFRÆ÷F–öä¶W“¦—bæ–BÆÆ&VÃ¦—bæÆ&VÂÇG—S¢v&–ârÇV#£Æ7F–öã§G'VRÀ¢6÷7C¦Vw†—bæ6÷7DÖ–æ÷"’ÆFV'C¦Vw†—bæFV'DÖ–æ÷"’ÆVff÷'C¦—bæVff÷'D†÷W'2ÆF—7'WF–öã¦—bæF—7'WF–öâÇfÇVS£À¢S¦w&–BæÖ†F“ÓæVw†—bæVffV7G2ç&VGV6R‚†âÇ‚“Óæâ²‡‚æF“ÃÖF“÷‚æÖ÷VçDÖ–æ÷#£’Ã’’—Ð¢Ò¢6öç7BF‡3Ö66W2æÖ‡3ÓæWfÇVFR‡2ÅµÒÇ¶g&öÔF—Ò’¢6öç7B&ö&ÆVÓ×¶–C¦Æ—fRæ†6‚Æö&¦V7F—fS¢w&W6W'fU÷&÷FV7F–öârÆÖöFS¢vW‡V7FVBrÆ†÷&—¦öäF—3£“Ç&÷tF—3¦w&–BÀ¢#§F‡5³ÒçF‚ç6Æ–6R†g&öÔF’Ó’æÖ†Vw’Ç&W6W'fS¦Vw†&6RçöÆ–7’ç&W6W'fTÖ–æ÷"’Çf'2Æ6æF–FFW2ÆW†6ÇW6–öç3¥µÒÆw&÷W3¥²ââæw&÷W2çfÇVW2‚•ÒÀ¢6öæfÆ–7G3¥µÒÆÆ–æ·3¥µÒÆW‡G&&÷w3¥µÒÆÖ„7F–öç3¦çVÆÂÇfÇVUF&vWC¦çVÆÂÆVff÷'D6¦&6RçöÆ–7’æVff÷'D66—G”†÷W'3óöçVÆÂÀ¢FV'DÆ–Ö—C¦&6RçöÆ–7’æÆÆ÷tFV'CöVw†&6RçöÆ–7’æÖ„FV'DÖ–æ÷"“£À¢&ö'W7C§F‡2ç6Æ–6Rƒ’æÖ‡FƒÓâ‡¶–C¢vÆFSrrÆÆ&VÃ¢tW‡V7FVB&V6V—G2³vBrÄ#§F‚çF‚ç6Æ–6R†g&öÔF’Ó’æÖ†Vw’ÄS¤ö&¦V7Bæg&öÔVçG&–W2‡f'2æÖ‡cÓå·bææÖRÇbäUÒ’—Ò’—Ð¢&WGW&â¶Æ—fRÆ÷F–öç2Æ66W2ÇF‡2Ç&ö&ÆVÒÆ6†ö–6W7Ð§Ð ¦W‡÷'BgVæ7F–öâ÷F–Ö—¦R†&öö²Æ–çWBÇ6öÇfW"—°¢6öç7B¶Æ—fRÆ÷F–öç2Æ66W2ÇF‡2Ç&ö&ÆVÒÆ6†ö–6W7ÓÖFB†&öö²Æ–çWB¢òòâV×G’6†ö–6R6WB†2æòfV6–&ÆR–çFW'fVçF–öâFò&÷fRâWfÇVFRF†P¢òòVæ6†ævVBF‡2F—&V7FÇ’Âv—F‚æò÷F–ÖÆ—G’6Æ–Ò÷"7–çF†WF–26öÇfW"Wf–FVæ6Rà¢–b‚6†ö–6W2æÆVæwF‚—°¢6öç7Bv÷'7CÔÖF‚æÖ–â‚ââçF‡2æÖ‡ÓçæÖ–äÖ–æ÷"’’ÆvÔÖF‚æÖ‚ƒÆÆ—fRçöÆ–7’ç&W6W'fTÖ–æ÷"×v÷'7B¢6öç7B66Væ&–ô–CÖ†6„öb…¶Æ—fRæ†6‚Æ÷F–öç2Æ66W2æÖ‡3Óç2æ†6‚•Ò¢&WGW&â¶FV6—6–öä–C¦†6„öb…²v†öÆBrÇ66Væ&–ô–EÒ’Ç66Væ&–ô–BÆ÷F–öç2Ç&Wf—6–öã¦Æ—fRç&Wf—6–öâÇ6æ6†÷D†6ƒ¦Æ—fRæ†6‚À¢66T†6†W3¦66W2æÖ‡3Óç2æ†6‚’Ç7F'C¦Æ—fRç7F'DFFRÆFFW3¦F—2æÖ†“ÓæFFTödF’†Æ—fRç7F'DFFRÆ’’’Æ÷Væ–æs¦Æ—fRæ÷Væ–ærÀ¢&W6W'fS¦Æ—fRçöÆ–7’ç&W6W'fTÖ–æ÷"ÆFV'DÆ–Ö—C¦Æ—fRçöÆ–7’æÖ„FV'DÖ–æ÷"ÆVff÷'D6§&ö&ÆVÒæVff÷'D6Æ–G3¥µÒÆ6öFW3¥µÒÀ¢&6VÆ–æS§F‡5³ÒÇÆã§F‡5³ÒÇ7G&W73§F‡5³ÓóöçVÆÂÇ7G&W74&6S§F‡5³ÓóöçVÆÂÇv÷'7BÆvÆ6÷7C£À¢÷WF6öÖS¦vòu%D”Âs¢uD$tUEôÔUBrÆVÆ–v–&ÆS¥µÒÆ7F–öç3¥µÒÇfW&–f–VC§G'VRÇ6öÇfW#§¶Væv–æS¢tF—&V7BWfÇVF–öârÀ¢7G&–7C¦vòt”ädT4”$ÄRs¢tdT4”$ÄRrÇ7FGW3¢täõô5D”ôârÆÖöFS¢v†öÆBrÇ7FvW3¥µ××Ð¢Ð¢6öç7B7G&–7C×6öÇfTÆW‚‡6öÇfW"Ç&ö&ÆVÒÂw7G&–7Br¢6†V6²…²tõD”ÔÂrÂt”ädT4”$ÄRuÒæ–æ6ÇVFW2‡7G&–7Bç7FGW2’Âv–æ6öæ6ÇW6—fR7G&–7B6öÇfRr¢6öç7B'Vã×7G&–7Bç7FGW3ÓÓÒt”ädT4”$ÄRs÷6öÇfTÆW‚‡6öÇfW"Ç&ö&ÆVÒÂvF–væ÷7F–2r“§7G&–7@¢6†V6²‡'Vâç7FGW3ÓÓÒtõD”ÔÂrbg'Vâç7FvW2æÆVæwF‚bg'Vâç7FvW2æWfW'’‡ƒÓç‚ç7FGW3ÓÓÒtõD”ÔÂr’ÂwVçfW&–f–VB6öÇWF–öâr¢6öç7B–G3×'Vâç6VÆV7F–öâæÖ‡ƒÓç‚æ6æF–FFT–B¢6†V6²‡'Vâç7FvW2æWfW'’‡7FvSÓäçVÖ&W"æ—4f–æ—FR‡7FvRæö&¦V7F—fR’’ÂvÖ—76–ær6öÇfW"Wf–FVæ6Rr¢6öç7B6VÆV7FVCÖ6†ö–6W2æf–ÇFW"‡ƒÓæ–G2æ–æ6ÇVFW2‡‚æ–B’¢6†V6²‡6VÆV7FVBæÆVæwFƒÓÓÖ–G2æÆVæwF‚bg'Vâç6VÆV7F–öâæWfW'’‡ƒÓç‚æ÷F–öä¶W“ÓÓ×‚æ6æF–FFT–B’Âv–çfÆ–B6VÆV7F–öâr¢6†V6²‡&ö&ÆVÒæVff÷'D6ÓÓÖçVÆÇÇÇ6VÆV7FVBç&VGV6R‚†âÆ’“Óæâ¶’æVff÷'D†÷W'2Ã“Ã×&ö&ÆVÒæVff÷'D6ÂvVff÷'Br¢6öç7BÆç3Ö66W2æÖ‚‡2Æ¢“Óç°¢6öç7BWfÅÆãÖWfÇVFR‡2Æ–G2Ç¶g&öÔF“¤ÖF‚æÖ‚ƒÇ2æ4ödF’—Ò¢6öç7B&ööc×fW&–g•'Vâ‡2Ç²ââç'VâÇ6VÆV7FVC¦–G2Ç6æ6†÷D†6ƒ§2æ†6‡Ò¢6†V6²‡&ööbæö²bg&ööbæÖ–äÖ–æ÷#ÓÓÖWfÅÆâæÖ–äÖ–æ÷"bg&ööbæ6÷7DÖ–æ÷#ÓÓÖWfÅÆâæ6÷7DÖ–æ÷"Âv–æFWVæFVçBfW&–f–6F–öâr¢6†V6²†WfÅÆâæFV'DÖ–æ÷#ÃÖÆ—fRçöÆ–7’æÖ„FV'DÖ–æ÷"bdÖF‚ç&÷VæB‡'VâçfÇVW2æ6÷7B£“ÓÓÖWfÅÆâæ6÷7DÖ–æ÷"Âv6÷7B÷"FV'Br¢6öç7BÖG&—ƒÖ£÷&ö&ÆVÒç&ö'W7E¶¢ÓÓ§&ö&ÆVÐ¢f÷"†6öç7B’öbF—2—°¢–b†“ÄÖF‚æÖ‚ƒÇ2æ4ödF’’—°¢6†V6²†WfÅÆâçF…¶’ÓÓÓÓ×F‡5¶¥ÒçF…¶’ÓÒÂv†—7F÷'’6†ævVBr¢6öçF–çVP¢Ð¢6öç7B³Ö’ÔÖF‚æÖ‚ƒÇ2æ4ödF’¢6öç7B66ƒ×&ö&ÆVÒçf'2æf–ÇFW"‡ƒÓæ–G2æ–æ6ÇVFW2‡‚æ6æF–FFT–B’’ç&VGV6R‚†âÇ‚“Óæâ´ÖF‚ç&÷VæB‚†£öÖG&—‚äU·‚ææÖUÓ§‚äR•¶µÒ£’ÄÖF‚ç&÷VæB†ÖG&—‚ä%¶µÒ£’¢6†V6²†66ƒÓÓÖWfÅÆâçF…¶’ÓÒÂvF–Ç’&V6öæ6–Æ–F–öâr¢Ð¢&WGW&âWfÅÆà¢Ò¢6öç7Bv÷'7CÔÖF‚æÖ–â‚ââçÆç2æÖ‡ƒÓç‚æÖ–äÖ–æ÷"’’ÆvÔÖF‚æÖ‚ƒÆÆ—fRçöÆ–7’ç&W6W'fTÖ–æ÷"×v÷'7B¢–b‡'VâæÖöFSÓÓÒvF–væ÷7F–2r–6†V6²†vãbdÖF‚ç&÷VæBƒ§'Vâç7FvW5³Òæö&¦V7F—fR“ÓÓÖvbdÖF‚ç&÷VæBƒ§'Vâç7FvW5³Òæö&¦V7F—fR“ÓÓÔÖF‚æÖ‚ƒÂ×v÷'7B’ÂvF–væ÷7F–2Ö—6ÖF6‚r¢VÇ6R6†V6²‚vÂw&W6W'fRr¢6öç7B66Væ&–ô–CÖ†6„öb…¶Æ—fRæ†6‚Æ÷F–öç2Æ66W2æÖ‡3Óç2æ†6‚•Ò¢6öç7BFV6—6–öä–CÖ†6„öb…²u$rÇ66Væ&–ô–BÆ–G2ÇÆç2æÖ‡ÓççF‚•Ò¢6öç7B&W7VÇC×¶FV6—6–öä–BÇ66Væ&–ô–BÆ÷F–öç2Ç&Wf—6–öã¦Æ—fRç&Wf—6–öâÇ6æ6†÷D†6ƒ¦Æ—fRæ†6‚Æ66T†6†W3¦66W2æÖ‡3Óç2æ†6‚’À¢7F'C¦Æ—fRç7F'DFFRÆFFW3¦F—2æÖ†“ÓæFFTödF’†Æ—fRç7F'DFFRÆ’’’Æ÷Væ–æs¦Æ—fRæ÷Væ–ærÇ&W6W'fS¦Æ—fRçöÆ–7’ç&W6W'fTÖ–æ÷"À¢FV'DÆ–Ö—C¦Æ—fRçöÆ–7’æÖ„FV'DÖ–æ÷"ÆVff÷'D6§&ö&ÆVÒæVff÷'D6Æ–G2Æ6öFW3§'Vâç6VÆV7FVD6öFW2Æ&6VÆ–æS§F‡5³ÒÇÆã§Æç5³ÒÀ¢7G&W73§Æç5³ÓóöçVÆÂÇ7G&W74&6S§F‡5³ÓóöçVÆÂÇv÷'7BÆvÆ6÷7C§Æç5³Òæ6÷7DÖ–æ÷"Æ÷WF6öÖS¦vòu%D”Âs¢uD$tUEôÔUBrÀ¢VÆ–v–&ÆS¦6†ö–6W2æÖ†“Óæ’æ–B’Æ7F–öç3§6VÆV7FVBæÖ‚‡¶–BÆ6öFRÇ6÷W&6T–G2Æ6÷7DÖ–æ÷"ÆVffV7G7Ò“Óâ‡¶–BÆ6öFRÇ6÷W&6T–G2Æ6÷7DÖ–æ÷"ÆVffV7G7Ò’’À¢6öÇfW#§¶Væv–æS§'VâæVæv–æRÇfW'6–öã§'VâæVæv–æUfW'6–öâÇ7G&–7C§7G&–7Bç7FGW2ÆÖöFS§'VâæÖöFRÇ7FGW3§'Vâç7FGW2À¢7FvW3§'Vâç7FvW2æÖ‚‡¶æÖRÇ7FGW2Æö&¦V7F—fRÆÖ—vÒ“Óâ‡¶æÖRÇ7FGW2Æö&¦V7F—fRÆÖ—vÒ’’Ç&ööc§'Vâç&öögÒÇfW&–f–VC§G'VWÐ¢&WGW&â&W7VÇ@§Ð
+ const i=book.decisions.findIndex(v=>v.uid===d.uid)
+ if(i<0)book.decisions.push(d)
+ else book.decisions[i]=d
+ book.d=d
+}
+function invalidate(book){
+ const d=book.d
+ if(!d||!['review','approved'].includes(d.state))return
+ setCurrent(book,{...d,state:'invalidated',actions:d.actions.map(a=>({...a,status:'invalidated',approval:undefined}))})
+ record(book,'invalidated',d.uid)
+}
+function draft(book,result){
+ const {live,cases,choices,problem}=adapt(book,book.settings)
+ check(result.verified&&result.solver.status==='OPTIMAL'&&result.ids.length>0,'no-action')
+ check(live.hash===result.snapshotHash&&live.revision===result.revision&&same(result.options,book.settings)&&
+  same(cases.map(s=>s.hash),result.caseHashes)&&same(choices.map(x=>x.id),result.eligible),'stale')
+ const constraints={reserve:live.policy.reserveMinor,debt:problem.debtLimit,effort:problem.effortCap,
+  groups:problem.groups,rows:problem.rowDays,policy:live.policy.policyVersion}
+ const targets=result.ids.map(id=>choices.find(x=>x.id===id))
+ check(targets.every(Boolean)&&new Set(result.ids).size===targets.length&&same(result.actions,
+  targets.map(({id,code,sourceIds,costMinor,effects})=>({id,code,sourceIds,costMinor,effects})).sort((a,b)=>result.eligible.indexOf(a.id)-result.eligible.indexOf(b.id))),'eligibility')
+ const solverHash=hashOf([live.hash,result.scenarioId,result.decisionId,constraints,targets])
+ const plan={id:'PLAN-'+result.decisionId,snapshotHash:solverHash}
+ const actions=targets.map(iv=>draftAction(plan,iv,book.b,cases[0],0))
+ return {business:book.b.id,mission:'protect',uid:result.decisionId,hash:live.hash,solverHash,scenarioId:result.scenarioId,
+  options:book.settings,revision:live.revision,targets,actions,constraints,asOf:book.b.asOfDay,
+  before:result.baseline,after:result.plan,outcome:result.outcome,strict:result.solver.strict,state:'proposed'}
+}
+function payload(a){
+ const {status,approval,log,executedAt,...body}=a
+ return body
+}
+function validate(book,d,result,request){
+ const expected=draft(book,result)
+ check(d&&d.uid===request.id&&d.uid===expected.uid&&d.solverHash===expected.solverHash&&
+  same(d.constraints,expected.constraints)&&same(d.targets,expected.targets)&&d.scenarioId===request.scenarioId&&
+  d.scenarioId===expected.scenarioId&&same(d.options,expected.options)&&same(d.after,expected.after)&&same(d.before,expected.before),'stale')
+ check(same(expected.actions.map(payload),d.actions.map(payload))&&same(request.actions,d.actions),'payload')
+}
+export function outcome(book){
+ const prior=[...book.decisions].reverse().find(d=>d.state==='simulated'&&d.targets.some(x=>x.lever==='accelerate'))
+ if(!prior)return null
+ const iv=prior.targets.find(t=>t.lever==='accelerate')
+ const action=prior.actions.find(a=>a.interventionId===iv.id)
+ const matched=book.outcomes.filter(o=>o.decision===prior.uid&&o.target===iv.sourceIds[0])
+ const scoped={...book.b,settlements:book.b.settlements.filter(s=>matched.some(o=>o.id===s.id&&s.evidenceIds.includes(o.receiptRef)))}
+ return {...reconcile(action,scoped,iv),decision:prior.uid,evidence:matched.map(o=>o.receiptRef),verifiedBenefit:null}
+}
+// All writes are applied to a private copy, then committed under a version check.
+export async function transition(current,request,solve,rights){
+ let book=structuredClone(current)
+ const {op}=request
+ const {b}=book
+ check(b.synthetic&&b.fixtureId==='TV-PYC-91-v1'&&rights.includes('write'),'permission')
+ check(request.hash===buildSnapshot(b).hash,'stale')
+ if(op==='scenario'){
+  const settings=scenario(request.settings)
+  if(!same(settings,book.settings)){
+   adapt(book,settings)
+   invalidate(book)
+   book.settings=settings
+   record(book,op,JSON.stringify(settings))
+  }
+ }else if(op==='add'||op==='edit'){
+  check(request.row?.kind==='invoice','unsupported')
+  book=revise(book,op,{rows:[request.row]})
+  book.ctx.entity=request.row.id.trim()
+ }else if(op==='reserve'){
+  check(minor(request.amount)!==b.policy.reserveMinor,'unchanged')
+  book=revise(book,'policy',{name:b.name,reserve:request.amount,opening:(b.openingCashMinor/100).toFixed(2)})
+ }else if(op==='select'){
+  const result=await solve(book,book.settings)
+  check(result.decisionId===request.id&&request.scenarioId===result.scenarioId,'stale')
+  const prev=book.decisions.find(x=>x.uid===result.decisionId)
+  check(!prev||prev.state==='invalidated','already-selected')
+  const proposal=draft(book,result)
+  const d=advance(b,proposal,rights)
+  setCurrent(book,d)
+  book.ctx.scenario=d.scenarioId
+  record(book,'review',d.uid)
+ }else if(op==='approve'||op==='simulate'){
+  const d=active(book)
+  check(d&&d.state===(op==='approve'?'review':'approved'),'stale')
+  check(b.policy.approvers.includes('owner')&&rights.includes(op),'permission')
+  validate(book,d,await solve(book,book.settings),request)
+  if(op==='simulate')check(d.actions.every(a=>a.status==='approved'&&validateApproval(a,d.solverHash).valid),'approval')
+  const next=advance(b,d,rights)
+  check(next.actions.every(a=>validateApproval(a,d.solverHash).valid),'approval')
+  setCurrent(book,next)
+  record(book,next.state,next.uid)
+ }else if(['receipt','reconcile','withdraw'].includes(op)){
+  check(rights.includes('reconcile'),'permission')
+  const prior=book.decisions.find(d=>d.state==='simulated'&&d.targets.some(x=>x.lever==='accelerate'&&x.sourceIds.includes('AR-A-49')))
+  check(prior,'simulation-required')
+  if(op==='receipt'){
+   check(Number(request.day)>prior.asOf,'date')
+   book=revise(book,op,{id:request.id,target:'AR-A-49',day:request.day,amount:request.amount})
+  }else book=revise(book,op,{id:request.id})
+ }else throw Error('unsupported')
+ if(b.revision!==book.b.revision&&current.d&&current.d.state!==book.d?.state)record(book,'invalidated',current.d.uid)
+ return book
+}
+
