@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/workflow", "destination": "/api/workflow" },
+    { "source": "/decision", "destination": "/api/decision" }
+  ],
+  "functions": {
+    "api/[...path].mjs": { "maxDuration": 60 }
+  }
+}
