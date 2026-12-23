@@ -12,7 +12,7 @@
   "functions": {
     "api/[...path].mjs": {
       "maxDuration": 60,
-      "includeFiles": "**/*.ts"
+      "includeFiles": "function-bundle/**/*"
     }
   }
 }
