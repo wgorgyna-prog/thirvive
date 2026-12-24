@@ -1,56 +1,61 @@
 import {useSyncExternalStore} from 'react'
-import {proof,switchTo,rpc,operations} from './foundation.mjs'
+import {proof,switchTo} from './foundation.mjs'
+import {buildHandoff,approveHandoff,validateHandoff,invalidateHandoff,executeHandoffDemo} from './handoff.mjs'
 const key='thirvive:lab:2a'
 const saved=JSON.parse(sessionStorage.getItem(key)||'{}')
+const same=saved.hash===proof.contract.hash
 const subs=new Set()
 let revision=0
-const book=proof.book
-const day=Number.isInteger(saved.day)&&saved.day>=1&&saved.day<=91?saved.day:proof.contract.day
-let state={result:null,error:false,pending:false,day,settings:book.settings,selected:null,
- version:proof.version,decision:book.d,problem:'',busy:false}
+const initialHandoff=saved.handoff?(same?saved.handoff:invalidateHandoff(saved.handoff,proof.book)):null
+let state={result:null,error:false,pending:false,day:same?saved.day:proof.contract.day,
+ settings:same?saved.settings:{funding:false,delay:0},selected:same?saved.selected:null,
+ handoff:same?initialHandoff:null,handoffValid:same&&initialHandoff?validateHandoff(initialHandoff,proof.book):null}
 function set(patch){
  state={...state,...patch}
- sessionStorage.setItem(key,JSON.stringify({day:state.day,hash:proof.contract.hash}))
+ const {day,settings,selected,handoff}=state
+ sessionStorage.setItem(key,JSON.stringify({day,settings,selected,handoff,hash:proof.contract.hash}))
  for(const fn of subs)fn()
 }
 export const setDay=day=>{if(Number.isInteger(day)&&day>=1&&day<=91)set({day})}
-const send=(op,data={})=>rpc({...data,op,version:state.version,hash:proof.contract.hash})
-export async function command(op,data={},lang=proof.contract.lang){
- if(state.busy)return
- set({busy:true,problem:''})
- const {decision:d,result:r}=state
+export const selectPlan=()=>{
+ if(!state.result)return
  try{
-  if(op==='select')data={id:r.decisionId,scenarioId:r.scenarioId}
-  if(op==='approve'||op==='simulate')data={id:d.uid,scenarioId:d.scenarioId,actions:d.actions}
-  const answer=await send(op,data)
-  if(op==='select'){
-   set({decision:answer.book.d,version:answer.version,selected:answer.book.d.uid,busy:false})
-  }else{
-   proof.language(lang)
-   location.reload()
-  }
- }catch(e){set({busy:false,problem:e.message})}
+  const handoff=buildHandoff(proof.book,state.result)
+  set({selected:state.result.decisionId,handoff,handoffValid:validateHandoff(handoff,proof.book)})
+ }catch{set({error:true})}
 }
-export const selectPlan=()=>command('select')
+export const approveSelected=(actor='owner',rights=[])=>{
+ if(!state.handoff)return null
+ const next=approveHandoff(state.handoff,proof.book,actor,rights)
+ const handoffValid=validateHandoff(next,proof.book)
+ set({handoff:next,handoffValid})
+ return next
+}
+export const simulateSelected=(rights=[])=>{
+ if(!state.handoff)return null
+ const next=executeHandoffDemo(state.handoff,proof.book,rights)
+ set({handoff:next,handoffValid:validateHandoff(next,proof.book)})
+ return next
+}
 export const openLab=(experience,lang)=>switchTo(experience,lang,true)
-export const openOps=(experience,lang,tab)=>operations(experience,lang,tab)
 export async function solve(settings=state.settings){
- if(state.busy)return
  const ticket=++revision
- const changed=state.settings.delay!==settings.delay||state.settings.funding!==settings.funding
- set({result:null,pending:true,error:false,selected:null,problem:''})
+ const previous=state.selected
+ const previousHandoff=state.handoff
+ set({settings,result:null,pending:true,error:false,selected:null,handoff:null,handoffValid:null})
  try{
-  if(changed){
-   const update=await send('scenario',{settings})
-   set({version:update.version,decision:update.book.d,settings:update.book.settings})
-  }
-  const result=await send('solve',{settings})
+  const response=await fetch('/decision',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({commands:proof.commands,hash:proof.contract.hash,settings})})
+  if(!response.ok)throw Error()
+  const result=await response.json()
   if(ticket!==revision)return
-  if(result.snapshotHash!==proof.contract.hash||!result.verified||result.options.funding!==settings.funding||result.options.delay!==settings.delay)throw Error('stale')
-  const d=state.decision
-  set({result,pending:false,selected:d?.uid===result.decisionId&&d.state!=='invalidated'?d.uid:null})
- }catch(e){if(ticket===revision)set({error:true,pending:false,problem:e.message})}
+  if(result.snapshotHash!==proof.contract.hash||!result.verified||result.options.funding!==settings.funding||result.options.delay!==settings.delay)throw Error()
+  const keep=previous===result.decisionId&&previousHandoff&&previousHandoff.snapshotHash===proof.contract.hash
+  const handoff=keep?previousHandoff:null
+  const handoffValid=handoff?validateHandoff(handoff,proof.book):null
+  set({result,pending:false,selected:keep?previous:null,handoff,handoffValid})
+ }catch{if(ticket===revision)set({error:true,pending:false})}
 }
 const subscribe=fn=>{subs.add(fn);return ()=>subs.delete(fn)}
 export function useDecision(){return useSyncExternalStore(subscribe,()=>state)}
-if(location.pathname.endsWith('/lab')||location.pathname.includes('/ops/')||/\/(actions|outcomes)$/.test(location.pathname))void solve()
+if(location.pathname.endsWith('/lab'))void solve()
