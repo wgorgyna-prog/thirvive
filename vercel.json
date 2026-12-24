@@ -1,0 +1,18 @@
+{
+  "outputDirectory": "dist",
+  "redirects": [
+    { "source": "/", "destination": "/professional/workspace/data", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/workflow", "destination": "/api/workflow" },
+    { "source": "/decision", "destination": "/api/decision" },
+    { "source": "/professional/:path*", "destination": "/professional/index.html" },
+    { "source": "/universe/:path*", "destination": "/universe/index.html" }
+  ],
+  "functions": {
+    "api/[...path].mjs": {
+      "maxDuration": 60,
+      "includeFiles": "function-bundle/**/*"
+    }
+  }
+}

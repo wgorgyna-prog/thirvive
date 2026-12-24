@@ -1,0 +1,18 @@
+import {useReview} from '../../../../src/review.mjs'
+import {useT,Card,Note,Pill} from '../kit'
+import {egp} from '../format'
+
+export default function Actions(){
+ const {lang}=useT(),v=useReview(lang),{tr,marks,rows,day,setDay,status,busy,canAct,label,primary,submit,send,switchOps,lab,view,invoice,outcome,evidence}=v
+ if(!v.r)return <Card title={tr('Action Depot','مستودع الإجراءات')}>Loading shared decision…</Card>
+ return <div data-testid="governance" data-state={JSON.stringify(marks)} className="space-y-4">
+  <Card title={tr('Action Depot · Decision Operations','مستودع الإجراءات · إدارة القرارات')} action={<Pill>{status}</Pill>}>
+   <div className="mb-3 flex flex-wrap gap-2"><button className="btn btn-primary" disabled={!canAct||busy} onClick={primary}>{label}</button><button className="btn btn-ghost" onClick={()=>lab('universe')}>{tr('Decision Lab','مختبر القرار')}</button><button className="btn btn-ghost" onClick={()=>switchOps('professional','actions')}>{tr('← THIRVIVE Professional','← THIRVIVE Professional')}</button></div>
+   <p>{tr('Decision','القرار')} <code>{marks.decision||'—'}</code> · {tr('Scenario','السيناريو')} {marks.scenario}</p>
+   <p className="mt-2 text-xs">{tr('Synthetic simulation only. Approval and execution are not verified achievement.','محاكاة اصطناعية فقط. الاعتماد والتنفيذ ليسا إنجازاً موثقاً.')}</p>
+   {v.d?.actions?.map(a=><Card key={a.id} title={`${a.code} · ${a.subject}`}><dl className="grid grid-cols-[110px_1fr] gap-2 text-xs"><dt>{tr('Recipient','المستفيد')}</dt><dd>{a.recipient}</dd><dt>{tr('Channel','القناة')}</dt><dd>{a.channel}</dd><dt>{tr('Amount · day','المبلغ · اليوم')}</dt><dd>{egp(a.amountMinor,lang)} · {a.targetDate}</dd><dt>{tr('Disclosure','الإفصاح')}</dt><dd>{a.disclosure}</dd><dt>{tr('Payload hash','بصمة الإجراء')}</dt><dd className="break-all font-mono">{a.payloadHash}</dd></dl></Card>)}
+   <h3 className="mt-4">{tr('Financial paths · day','المسارات المالية · اليوم')} {day}</h3><input aria-label="Shared day" type="range" min="1" max="91" value={day} onChange={e=>setDay(Number(e.target.value))}/><div className="space-y-2">{rows.map(([name,val,min,end])=><div key={name} className="flex justify-between gap-2 text-xs"><span>{name}<small className="block">{tr('Minimum','الحد الأدنى')} {min}</small></span><b>{val}</b></div>)}</div>
+  </Card>
+  <Card title={tr('Synthetic receipt reconciliation','مطابقة الإيصال الاصطناعي')}><p>{tr('Invoice outstanding','المستحق')} {egp(view.s.outstanding[invoice.id],lang)}</p><p>{tr('Cash evidence','دليل النقد')} {evidence}</p><p>{tr('Verified benefit','الأثر الموثق')} {outcome?.verifiedBenefit==null?tr('Not independently established','لم يُثبت بشكل مستقل'):egp(outcome.verifiedBenefit,lang)}</p><form className="mt-3 space-y-2" onSubmit={e=>submit(e,'receipt')}><input className="field" name="id" defaultValue="BANK-NI-040" aria-label="Receipt identifier"/><input className="field" name="day" type="number" defaultValue="40"/><input className="field" name="amount" type="number" defaultValue="20000"/><button className="btn btn-primary">{tr('Record synthetic receipt','تسجيل إيصال اصطناعي')}</button></form><button className="btn btn-ghost mt-2" onClick={()=>send('reconcile',{id:'BANK-NI-040'})}>{tr('Match bank statement','مطابقة كشف البنك')}</button><form className="mt-3 flex gap-2" onSubmit={e=>submit(e,'reserve')}><input className="field" name="reserve" type="number" defaultValue={String(view.s.reserve/100)} aria-label="Reserve assumption"/><button className="btn btn-ghost">{tr('Update reserve','تحديث الاحتياطي')}</button></form><Note>{tr('Estimated paths and independently verified outcomes are shown separately.','تُعرض المسارات التقديرية والنتائج الموثقة بشكل مستقل.')}</Note></Card>
+ </div>
+}
